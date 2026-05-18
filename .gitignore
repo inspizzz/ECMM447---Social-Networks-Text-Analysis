@@ -1,0 +1,166 @@
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+sdist/
+wheels/
+share/python-wheels/
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# Testing / linting / typing caches
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+.cache
+nosetests.xml
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+*.ipynb_checkpoints
+
+# =============================================================================
+# Node / Frontend (website_app/frontend)
+# =============================================================================
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Build outputs
+website_app/frontend/dist/
+website_app/frontend/build/
+website_app/frontend/.vite/
+website_app/frontend/.cache/
+website_app/frontend/.parcel-cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+logs/
+
+# Optional npm cache directory
+.npm
+.eslintcache
+.stylelintcache
+
+# =============================================================================
+# Project-specific: generated / cached artefacts
+# =============================================================================
+# Cached arXiv data, embeddings and intermediate results
+data/cache/
+litgraph/cache/
+
+# Generated visualisations / reports
+output/
+*.html
+# Keep the frontend entry HTML and any vendored library HTML
+!website_app/frontend/index.html
+!website_app/frontend/**/*.html
+!lib/**/*.html
+
+# Large model / embedding artefacts
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.parquet
+*.feather
+
+# Downloaded models / HuggingFace cache
+.cache/
+.huggingface/
+sentence_transformers/
+
+# =============================================================================
+# Secrets & environment
+# =============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# =============================================================================
+# Editors & IDEs
+# =============================================================================
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*.swn
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Cursor
+.cursor/
+
+# =============================================================================
+# Operating system
+# =============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# =============================================================================
+# Misc
+# =============================================================================
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
